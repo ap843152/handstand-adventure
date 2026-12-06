@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://handstand.adventurehotairballoon.com/sitemap.xml
